@@ -158,8 +158,11 @@ export function TermsPage() {
           <h2 className={h2}>3. Host Eligibility and Authority</h2>
           <p className={p}>3.1 You represent and warrant on an ongoing basis that:</p>
           <ul className={ll}>
-            <li>(a) you are at least 18 years of age</li>
-            <li>(b) you have full legal capacity and authority to accept and comply with these Terms;</li>
+            <li>(a) you are at least 16 years of age;</li>
+            <li>
+              (b) you have full legal capacity and authority to accept and comply with these Terms or,
+              if you are under 18 years of age, you meet the requirements under Clause 3.3;
+            </li>
             <li>
               (c) all information submitted to ToGatherSG is true, accurate, complete, and not
               misleading;
@@ -170,6 +173,21 @@ export function TermsPage() {
           <p className={p}>
             3.2 If you register as a Host on behalf of a business or entity, you represent and warrant
             that you are authorised to bind that business or entity to these Terms.
+          </p>
+          <p className={p}>
+            3.3 If you are aged 16 or 17, you must obtain the written consent of your parent or legal
+            guardian before registering as a Host, listing or hosting any Experience on the Platform.
+            Your parent or legal guardian must separately accept these Terms in their own capacity and
+            agree to assume responsibility for the obligations arising from your hosting activities,
+            including any applicable fees, refunds, chargebacks, penalties and liabilities, to the
+            extent permitted by Applicable Law.
+          </p>
+          <p className={p}>
+            3.4 ToGatherSG reserves the right to request proof of age, identity, parental or legal
+            guardian consent, acceptance of these Terms, and any other supporting documentation
+            reasonably required to verify your eligibility. ToGatherSG may reject, restrict, suspend
+            or terminate your Host account or listings if these requirements are not satisfied or if
+            the required consent is withdrawn.
           </p>
 
           <h2 className={h2}>4. Premise Eligibility and Compliance</h2>
@@ -377,7 +395,7 @@ export function TermsPage() {
             <strong>
               New Hosts are eligible for an introductory Platform Fee of 5% for their first 10
               successful transactions or until the total gross booking amount received through the
-              Platform reaches S$500, whichever occurs first.
+              Platform reaches S$100, whichever occurs first.
             </strong>{" "}
             Once either threshold is reached, the standard Platform Fee of 12.5% shall apply to
             subsequent transactions. The Platform Fee is exclusive of any applicable taxes, which will
@@ -450,6 +468,29 @@ export function TermsPage() {
             commercial terms from time to time by notice to you or by updating these Terms on our
             Platform. Any changes will apply from the effective date specified by ToGatherSG, and your
             continued listing or hosting after such date constitutes acceptance of the updated terms.
+          </p>
+          <p className={p}>
+            9.12 Where you are under 18 years of age, you must comply with all applicable age, account
+            ownership, adult representative and verification requirements imposed by third party
+            platforms appointed by ToGatherSG. Where required, your parent, legal guardian or eligible
+            adult representative must be added to your payment account in the capacity prescribed by
+            the relevant payment processor before payments may be accepted or payouts received.
+          </p>
+          <p className={p}>
+            9.13 You and your parent, legal guardian or adult representative must accept the
+            applicable terms and conditions of the relevant payment processor. The adult
+            representative must assume responsibility and liability for the payment account and its
+            activities as required under the payment processor's terms. You and your adult
+            representative must provide all required personal information, consent, identification
+            documents and supporting documentation for account onboarding and verification.
+          </p>
+          <p className={p}>
+            9.14 ToGatherSG reserves the right to restrict or suspend your ability to accept Bookings,
+            publish listings or receive payouts until all applicable payment onboarding, verification
+            and adult representative requirements have been satisfied. ToGatherSG shall not be
+            responsible for any delays, restrictions, rejected applications or failed payouts arising
+            from your failure to satisfy such requirements or from decisions made by the relevant
+            payment processor to the extent permitted by Applicable Law.
           </p>
 
           <h2 className={h2}>10. Taxes</h2>
