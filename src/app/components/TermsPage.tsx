@@ -391,15 +391,7 @@ export function TermsPage() {
           <p className={p}>
             9.2 ToGatherSG shall charge a <strong>Platform Fee of 12.5% per successful transaction</strong>{" "}
             booked through the Platform, unless a different fee, promotional rate or commercial
-            arrangement is agreed by ToGatherSG in writing.{" "}
-            <strong>
-              New Hosts are eligible for an introductory Platform Fee of 5% for their first 10
-              successful transactions or until the total gross booking amount received through the
-              Platform reaches S$100, whichever occurs first.
-            </strong>{" "}
-            Once either threshold is reached, the standard Platform Fee of 12.5% shall apply to
-            subsequent transactions. The Platform Fee is exclusive of any applicable taxes, which will
-            be added to the fees or deducted from your payouts if it becomes legally chargeable.
+            arrangement is agreed by ToGatherSG in writing.
           </p>
           <p className={p}>
             9.3 Unless otherwise determined by ToGatherSG, the Platform Fee shall be calculated on the
