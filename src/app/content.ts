@@ -118,7 +118,7 @@ export const siteContent = {
     subtitle: "Got questions or feedback? We would love to hear from you.",
     contactInfo: {
       email: "admin@togathersg.com",
-      phone: "+65 8659 6838",
+      phone: "+65 8198 9173",
       instagram: "@togather_sg",
     },
     form: {
