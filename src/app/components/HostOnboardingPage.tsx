@@ -14,8 +14,8 @@ export function HostOnboardingPage() {
           admin@togathersg.com
         </a>{" "}
         or contact us at{" "}
-        <a className="text-[#8A2BE2] underline" href="tel:+6586596838">
-          +65 8659 6838
+        <a className="text-[#8A2BE2] underline" href="tel:+6581989173">
+          +65 8198 9173
         </a>
         .
       </p>
