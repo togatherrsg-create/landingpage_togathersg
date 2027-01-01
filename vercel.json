@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "destination": "/home",
+      "permanent": false
+    },
+    {
       "source": "/auth/link",
       "destination": "https://jtlylvfohvhbqrkllmsu.supabase.co/functions/v1/auth-redirect",
       "permanent": false
