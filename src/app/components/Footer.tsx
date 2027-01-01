@@ -9,8 +9,8 @@ export function Footer() {
     if (href.startsWith("#")) {
       // On other pages (e.g. the guidelines page), there's no section to
       // scroll to — go to the landing page and let the browser jump there.
-      if (window.location.pathname.replace(/\/+$/, "") !== "") {
-        window.location.href = "/" + href;
+      if (!document.querySelector(href)) {
+        window.location.href = "/landing" + href;
         return;
       }
       const element = document.querySelector(href);
