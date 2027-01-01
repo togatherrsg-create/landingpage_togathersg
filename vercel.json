@@ -6,15 +6,146 @@
       "permanent": false
     }
   ],
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
+  "rewrites": [
+    {
+      "source": "/home",
+      "destination": "https://togathersg-web.vercel.app/home"
+    },
+    {
+      "source": "/explore",
+      "destination": "https://togathersg-web.vercel.app/explore"
+    },
+    {
+      "source": "/saved",
+      "destination": "https://togathersg-web.vercel.app/saved"
+    },
+    {
+      "source": "/inbox",
+      "destination": "https://togathersg-web.vercel.app/inbox"
+    },
+    {
+      "source": "/about",
+      "destination": "https://togathersg-web.vercel.app/about"
+    },
+    {
+      "source": "/become-host",
+      "destination": "https://togathersg-web.vercel.app/become-host"
+    },
+    {
+      "source": "/community",
+      "destination": "https://togathersg-web.vercel.app/community"
+    },
+    {
+      "source": "/confirm",
+      "destination": "https://togathersg-web.vercel.app/confirm"
+    },
+    {
+      "source": "/onboarding",
+      "destination": "https://togathersg-web.vercel.app/onboarding"
+    },
+    {
+      "source": "/bookings",
+      "destination": "https://togathersg-web.vercel.app/bookings"
+    },
+    {
+      "source": "/profile",
+      "destination": "https://togathersg-web.vercel.app/profile"
+    },
+    {
+      "source": "/corporate",
+      "destination": "https://togathersg-web.vercel.app/corporate"
+    },
+    {
+      "source": "/experiences",
+      "destination": "https://togathersg-web.vercel.app/experiences"
+    },
+    {
+      "source": "/support",
+      "destination": "https://togathersg-web.vercel.app/support"
+    },
+    {
+      "source": "/bookings/:path*",
+      "destination": "https://togathersg-web.vercel.app/bookings/:path*"
+    },
+    {
+      "source": "/profile/:path*",
+      "destination": "https://togathersg-web.vercel.app/profile/:path*"
+    },
+    {
+      "source": "/corporate/:path*",
+      "destination": "https://togathersg-web.vercel.app/corporate/:path*"
+    },
+    {
+      "source": "/experiences/:path*",
+      "destination": "https://togathersg-web.vercel.app/experiences/:path*"
+    },
+    {
+      "source": "/support/:path*",
+      "destination": "https://togathersg-web.vercel.app/support/:path*"
+    },
+    {
+      "source": "/auth/:path*",
+      "destination": "https://togathersg-web.vercel.app/auth/:path*"
+    },
+    {
+      "source": "/booking/:path*",
+      "destination": "https://togathersg-web.vercel.app/booking/:path*"
+    },
+    {
+      "source": "/host/:path*",
+      "destination": "https://togathersg-web.vercel.app/host/:path*"
+    },
+    {
+      "source": "/legal/:path*",
+      "destination": "https://togathersg-web.vercel.app/legal/:path*"
+    },
+    {
+      "source": "/messages/:path*",
+      "destination": "https://togathersg-web.vercel.app/messages/:path*"
+    },
+    {
+      "source": "/reviews/:path*",
+      "destination": "https://togathersg-web.vercel.app/reviews/:path*"
+    },
+    {
+      "source": "/_expo/:path*",
+      "destination": "https://togathersg-web.vercel.app/_expo/:path*"
+    },
+    {
+      "source": "/site/:path*",
+      "destination": "https://togathersg-web.vercel.app/site/:path*"
+    },
+    {
+      "source": "/assets/assets/:path*",
+      "destination": "https://togathersg-web.vercel.app/assets/assets/:path*"
+    },
+    {
+      "source": "/assets/node_modules/:path*",
+      "destination": "https://togathersg-web.vercel.app/assets/node_modules/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
   "headers": [
     {
       "source": "/.well-known/apple-app-site-association",
-      "headers": [{ "key": "Content-Type", "value": "application/json" }]
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ]
     },
     {
       "source": "/host-terms",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     }
   ]
 }
